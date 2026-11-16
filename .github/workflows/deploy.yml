@@ -30,6 +30,7 @@ jobs:
           node engine/verify-explanations.cjs
           node engine/verify-simulator.cjs
           node engine/verify-campaign.cjs
+          node engine/verify-reader.cjs
           node --check dist/app.js
           node --check dist/archive.js
           for source in dist/*.js; do
